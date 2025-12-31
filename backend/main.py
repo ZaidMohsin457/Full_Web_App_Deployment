@@ -4,6 +4,8 @@ from flask_sqlalchemy import SQLAlchemy
 import os
 from dotenv import load_dotenv
 
+import utils.transport
+import utils.session
 load_dotenv()
 
 app = Flask(__name__)
